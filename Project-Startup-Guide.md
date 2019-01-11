@@ -41,3 +41,4 @@ git clone https://github.com/Project-Kai/kai-ws.git
 pip3 install --upgrade -r requirements.txt
 ```
 
+Back to [Home](https://github.com/Project-Kai/kai-ws/wiki).
