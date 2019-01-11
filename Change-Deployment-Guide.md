@@ -12,7 +12,7 @@ Github currently serves as the code repository for kai web services. All deploym
   git init
   git add .
   git commit -m “initial version”
-  git remote add origin https://github.com/Project-Kai/kai-ws.git
+  git remote add origin https://github.com/Project-Kai/kai.git
   git pull origin master
   git push -u origin master
   ```
@@ -30,7 +30,7 @@ Github currently serves as the code repository for kai web services. All deploym
   Cloning the master repository to host server is only done during initial setup of a new environment. It is not necessary to perform during a change deployment.
 
   ```
-  git clone https://github.com/Project-Kai/kai-ws.git
+  git clone https://github.com/Project-Kai/kai.git
   ```
 
 ### 4. Updating host server
@@ -39,4 +39,4 @@ Github currently serves as the code repository for kai web services. All deploym
   git pull
   ```
 
-Back to [Home](https://github.com/Project-Kai/kai-ws/wiki).
+Back to [Home](https://github.com/Project-Kai/kai/wiki).
