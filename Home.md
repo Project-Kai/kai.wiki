@@ -6,4 +6,4 @@ Please refer to the guides below:
 
 1. [Startup Guide](https://github.com/Project-Kai/kai-ws/wiki/Project-Startup-Guide)
 2. [Git Deployment Guide](https://github.com/Project-Kai/kai-ws/wiki/Change-Deployment-Guide)
-3. [References](https://github.com/market-fresh/fishmonger/wiki/References)
+3. [References](https://github.com/Project-Kai/kai-ws/wiki/References)
