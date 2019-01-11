@@ -32,7 +32,7 @@ workon kai
 8. Synch from git repository
 
 ```
-git clone https://github.com/Project-Kai/kai-ws.git
+git clone https://github.com/Project-Kai/kai.git
 ```
 
 9. Install application requirements
@@ -41,4 +41,4 @@ git clone https://github.com/Project-Kai/kai-ws.git
 pip3 install --upgrade -r requirements.txt
 ```
 
-Back to [Home](https://github.com/Project-Kai/kai-ws/wiki).
+Back to [Home](https://github.com/Project-Kai/kai/wiki).
