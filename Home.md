@@ -4,6 +4,6 @@ This page provides a guide to future developers of the fishmonger web applicatio
 
 Please refer to the guides below:
 
-1. [Startup Guide](https://github.com/Project-Kai/kai-ws/wiki/Project-Startup-Guide)
-2. [Git Deployment Guide](https://github.com/Project-Kai/kai-ws/wiki/Change-Deployment-Guide)
-3. [References](https://github.com/Project-Kai/kai-ws/wiki/References)
+1. [Startup Guide](https://github.com/Project-Kai/kai/wiki/Project-Startup-Guide)
+2. [Git Deployment Guide](https://github.com/Project-Kai/kai/wiki/Change-Deployment-Guide)
+3. [References](https://github.com/Project-Kai/kai/wiki/References)
